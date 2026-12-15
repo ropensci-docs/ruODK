@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "5e7d8d246907492f5c4e877dcf17877b7b06682f",
+    "author": "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "time": "2026-12-14T23:08:06Z",
+    "files": 3,
+    "merge": false,
+    "message": "Bump ODK Central image pins (v2026.4.1, pyxform-http v5.0.0) (#193)\n\nCo-authored-by: florianm <762815+florianm@users.noreply.github.com>"
+  },
+  "repo": "https://github.com/ropensci/ruODK",
+  "pkg": "ruODK",
+  "time": "2026-12-14T23:57:09Z"
+}
